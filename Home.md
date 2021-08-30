@@ -10,6 +10,13 @@ During the Beta phase, Minecraft Server Version 1.16.5 is the single compatible 
 * Restart your minecraft server
 * Try out `/terminatorplus`
 
+### Compiling
+* Clone the repo to your computer
+* [Install and setup Maven here](https://maven.apache.org/install.html)
+* Enter into the repo directory
+* run `mvn clean package`
+* find artifacts in **target** folder
+
 ### Commands
 These are all the commands that are currently available in this plugin.
 * `<>` **Required**
